@@ -18,4 +18,5 @@ gcc -std=c11 -Wall -Wextra components_inventory.c -o components_inventory
 
 - C fundamentals: input/output, conditionals, loops, arrays, strings, functions and structs
 - Electronics-related practice
+- University coursework at HMU
 - Writing cleaner code with a README for every finished project
