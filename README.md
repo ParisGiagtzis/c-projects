@@ -22,4 +22,6 @@ gcc -std=c11 -Wall -Wextra components_inventory.c -o components_inventory
 - University coursework at HMU
 - Writing cleaner code with a README for every finished project
 
+-
+-
 coming soon...
