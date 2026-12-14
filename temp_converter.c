@@ -15,23 +15,37 @@ int main(void) {
     printf("2. Fahrenheit to Celsius\n");
     printf("Choose: ");
 
-    do {
-        scanf("%d", &choice);
-    } while (choice != 1 && choice != 2);
-    
+    if (scanf("%d", &choice) != 1) {
+        printf("Please enter a number.\n");
+        return 1;
+    }
+
+    if (choice != 1 && choice != 2) {
+        printf("Please choose 1 or 2.\n");
+        return 1;
+    }
+
     double tempc;
     double tempf;
 
     if (choice == 1) {
         printf("Enter temp in Celsius: ");
-        scanf("%lf", &tempc);
+        if (scanf("%lf", &tempc) != 1) {
+            printf("Please enter a valid temperature.\n");
+            return 1;
+        }
+
         double result = c_to_f(tempc);
         printf("%.2f °C = %.2f °F\n", tempc, result);
     }
 
     else {
         printf("Enter temp in Fahrenheit: ");
-        scanf("%lf", &tempf);
+        if (scanf("%lf", &tempf) != 1) {
+            printf("Please enter a valid temperature.\n");
+            return 1;
+        }
+
         double result = f_to_c(tempf);
         printf("%.2f °F = %.2f °C\n", tempf, result);
     }
