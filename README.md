@@ -7,6 +7,7 @@ Small C programs I am building while studying Electronic Engineering at Hellenic
 - `components_inventory.c` — struct-based inventory with total value and lowest-stock checks
 - `temperatures.c` — 2D array temperature measurements with daily averages and maximum
 - `ohm_law_calculator.c` — Ohm's law calculator that finds the unknown voltage, current, or resistance
+- `temp_converter.c` — Celsius/Fahrenheit temperature converter with a menu
 
 ## Build
 
