@@ -14,6 +14,15 @@ Small C programs I am building while studying Electronic Engineering at Hellenic
 ```bash
 gcc -std=c11 -Wall -Wextra components_inventory.c -o components_inventory
 ./components_inventory
+
+gcc -std=c11 -Wall -Wextra ohm_law_calculator.c -o ohm_law_calculator
+./ohm_law_calculator
+
+gcc -std=c11 -Wall -Wextra temperatures.c -o temperatures
+./temperatures
+
+gcc -std=c11 -Wall -Wextra temp_converter.c -o temp_converter
+./temp_converter
 ```
 
 ## Focus
